@@ -1,4 +1,4 @@
-package com.dorotamiler.hackerrank;
+package com.dorotamiler.hackerrank.uniquepairs;
 
 import java.util.HashSet;
 import java.util.Scanner;

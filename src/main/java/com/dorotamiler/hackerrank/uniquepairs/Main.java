@@ -1,6 +1,4 @@
-package com.dorotamiler.hackerrank;
-
-import static com.dorotamiler.hackerrank.UniquePairs.countUniquePairs;
+package com.dorotamiler.hackerrank.uniquepairs;
 
 public class Main {
 
