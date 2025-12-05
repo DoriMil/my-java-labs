@@ -2,7 +2,6 @@ package com.dorotamiler.utility;
 
 public class StringCompressor {
 
-
     public static String compress(String input) {
 
         if (input == null || input.isEmpty()) {
